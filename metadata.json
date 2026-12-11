@@ -1,0 +1,6 @@
+{
+  "name": "PlayBloques",
+  "description": "Motor sencillo de juegos 2D con programación visual por bloques Cuando… entonces…, gravedad, escena única y proyectos guardados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

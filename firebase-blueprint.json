@@ -1,0 +1,73 @@
+{
+  "entities": {
+    "GameProject": {
+      "title": "GameProject",
+      "description": "Single-scene 2D visual block game project owned by a signed-in user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "title": {
+          "type": "string",
+          "description": "Project title (1..60 characters)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Short project description (0..200 characters)."
+        },
+        "backgroundColorHex": {
+          "type": "string",
+          "description": "Hex background color for the 2D scene canvas."
+        },
+        "gravityEnabled": {
+          "type": "boolean",
+          "description": "Whether global scene gravity is active."
+        },
+        "gravityStrength": {
+          "type": "number",
+          "description": "Gravity multiplier (0.0 to 3.0)."
+        },
+        "exampleTemplate": {
+          "type": "boolean",
+          "description": "Whether this project was created from the editable example game."
+        },
+        "objects": {
+          "type": "array",
+          "description": "Bounded list (max 40) of 2D scene objects and their Cuando... entonces... rules."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "description",
+        "backgroundColorHex",
+        "gravityEnabled",
+        "gravityStrength",
+        "exampleTemplate",
+        "objects",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/projects/{projectId}": {
+      "schema": {
+        "$ref": "#/entities/GameProject"
+      },
+      "description": "User-scoped collection of saved 2D visual-block game projects."
+    }
+  }
+}

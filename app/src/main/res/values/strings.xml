@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PlayBloques</string>
+    <string name="sign_in_title">Crea juegos 2D sin código</string>
+    <string name="sign_in_subtitle">Coloca formas en la escena, conecta bloques «Cuando… entonces…» y juega al instante. Inicia sesión con Google para guardar tus proyectos en la nube.</string>
+    <string name="sign_in_google">Continuar con Google</string>
+    <string name="sign_in_cancelled">Inicio de sesión cancelado. Pulsa el botón para intentarlo de nuevo.</string>
+    <string name="projects_title">Mis proyectos</string>
+    <string name="new_project">Nuevo proyecto</string>
+    <string name="play_button">Jugar</string>
+    <string name="save_button">Guardar</string>
+    <string name="saved_toast">Proyecto guardado</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="empty_projects_title">Tu estudio está listo</string>
+    <string name="empty_projects_subtitle">Crea un proyecto desde cero o abre el juego de ejemplo editable para ver cómo funcionan los bloques.</string>
+    <string name="create_example_game">Cargar juego de ejemplo</string>
+    <string name="create_blank_game">Crear proyecto en blanco</string>
+    <string name="back">Volver</string>
+    <string name="retry">Reintentar</string>
+</resources>
